@@ -51,19 +51,7 @@ public class All {
 		}
 	}
 	
-	//Write a method that returns the factorial of a number.
-	public void factorial() {
-		
-	}
-//	Write a method that returns the reverse of a number.
-	public void reverse() {
-	}
-//	Write a method that returns whether a number is prime or not.
-	public void primeNumber() {
-	}
-//	Write a method that returns the count of digits in a number.
-	public void countDigits() {
-	}
+
 
 }
 
